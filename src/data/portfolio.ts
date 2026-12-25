@@ -199,6 +199,32 @@ export const FEATURED_PROJECTS: Project[] = [
     ],
     featuredSpan: 'lg:col-span-7',
   },
+  {
+    id: 'shree-food',
+    index: '05',
+    title: 'Shree Food — Full-Stack Cloud Kitchen & Live Ordering Platform',
+    subtitle: 'Commercial Full-Stack Build · Live Deployment',
+    category: 'Full-Stack & QA',
+    tags: ['Next.js', 'TypeScript', 'Supabase', 'Razorpay', 'UPI', 'Analytics'],
+    summary:
+      'Custom commercial web application for a local vegetarian cloud kitchen digitizing direct-to-customer orders, server-validated UPI/Razorpay payments, real-time order tracking, and a live Kanban kitchen dashboard with sales analytics.',
+    metrics: [
+      { label: 'Payments', value: 'UPI / Razorpay' },
+      { label: 'Tracking', value: 'Real-Time' },
+      { label: 'Admin Ops', value: 'Kanban + BI' },
+    ],
+    caseStudyDetails: [
+      'Designed and deployed a commercial ordering platform for a local vegetarian cloud kitchen using Next.js, TypeScript, and Supabase.',
+      'Implemented server-validated UPI/Razorpay payment flows for reliable, tamper-resistant checkout.',
+      'Built real-time order status tracking for customers paired with a live Kanban kitchen dashboard and sales analytics for the business owner.',
+    ],
+    github: 'https://github.com/20-Krishna-04/shree-food',
+    links: [
+      { label: 'Live Demo', href: 'https://shree-food.onrender.com', type: 'live' },
+      { label: 'GitHub Repository', href: 'https://github.com/20-Krishna-04/shree-food', type: 'github' },
+    ],
+    featuredSpan: 'lg:col-span-12' as 'lg:col-span-7',
+  },
 ]
 
 export const ADDITIONAL_BUILDS: AdditionalBuild[] = [
