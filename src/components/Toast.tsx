@@ -18,9 +18,9 @@ export function Toast({ message }: ToastProps) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.96 }}
             transition={{ duration: 0.22 }}
-            className="inline-flex items-center gap-2.5 rounded-full border border-[#10B981]/40 bg-[#121216]/95 px-4 py-2.5 font-mono text-xs text-[#FAFAFA] shadow-[0_18px_50px_rgba(0,0,0,0.65)] backdrop-blur-xl"
+            className="inline-flex items-center gap-2.5 rounded-full border border-[#7F1DFF]/40 bg-[#1A1A1D]/95 px-4 py-2.5 font-mono text-xs text-[#FAFAFA] shadow-[0_18px_50px_rgba(0,0,0,0.65)] backdrop-blur-xl"
           >
-            <CheckCircle2 className="h-4 w-4 text-[#10B981]" />
+            <CheckCircle2 className="h-4 w-4 text-[#D46F88]" />
             <span>{message}</span>
           </motion.div>
         )}

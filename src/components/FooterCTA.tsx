@@ -23,9 +23,9 @@ export function FooterCTA({ onCopyEmail, copied }: FooterCTAProps) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.5 }}
-          className="rounded-3xl border border-white/10 bg-[#121216]/90 p-8 sm:p-12 lg:p-14"
+          className="rounded-3xl border border-white/10 bg-[#1A1A1D]/90 p-8 sm:p-12 lg:p-14"
         >
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#10B981]">
+          <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#D46F88]">
             04 / Contact
           </p>
 
@@ -33,7 +33,7 @@ export function FooterCTA({ onCopyEmail, copied }: FooterCTAProps) {
             <button
               type="button"
               onClick={onCopyEmail}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#10B981] px-6 py-3.5 font-mono text-xs font-semibold uppercase tracking-wider text-[#09090B] transition-all hover:bg-[#34D399] active:scale-[0.98]"
+              className="gradient-cta inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-mono text-xs font-semibold uppercase tracking-wider text-white transition-opacity hover:opacity-90 active:scale-[0.98]"
             >
               {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
               <span>{copied ? 'Email Copied' : 'Copy Email'}</span>
@@ -43,7 +43,7 @@ export function FooterCTA({ onCopyEmail, copied }: FooterCTAProps) {
               href={`mailto:${PROFILE.email}`}
               className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#09090B] px-5 py-3.5 text-sm font-medium text-[#FAFAFA] transition-colors hover:border-[#06B6D4]/50"
             >
-              <Mail className="h-4 w-4 text-[#06B6D4]" />
+              <Mail className="h-4 w-4 text-[#D46F88]" />
               <span>{PROFILE.email}</span>
             </a>
 
@@ -51,7 +51,7 @@ export function FooterCTA({ onCopyEmail, copied }: FooterCTAProps) {
               href={PROFILE.phoneHref}
               className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#09090B] px-5 py-3.5 font-mono text-xs font-medium text-[#FAFAFA] transition-colors hover:border-[#10B981]/50"
             >
-              <Phone className="h-4 w-4 text-[#10B981]" />
+              <Phone className="h-4 w-4 text-[#7F1DFF]" />
               <span>{PROFILE.phone}</span>
             </a>
           </div>
@@ -61,26 +61,26 @@ export function FooterCTA({ onCopyEmail, copied }: FooterCTAProps) {
               href={PROFILE.githubUrl}
               target="_blank"
               rel="noreferrer"
-              className="group flex items-center justify-between rounded-2xl border border-white/10 bg-[#09090B]/70 px-5 py-4 transition-colors hover:border-[#10B981]/40"
+              className="group flex items-center justify-between rounded-2xl border border-white/10 bg-[#131313]/80 px-5 py-4 transition-colors hover:border-[#7F1DFF]/50"
             >
               <div>
                 <p className="font-display text-base font-semibold text-[#FAFAFA]">GitHub</p>
                 <p className="font-mono text-xs text-[#A1A1AA]">github.com/20-Krishna-04</p>
               </div>
-              <ArrowUpRight className="h-4 w-4 text-[#A1A1AA] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#10B981]" />
+              <ArrowUpRight className="h-4 w-4 text-[#A1A1AA] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#D46F88]" />
             </a>
 
             <a
               href={PROFILE.linkedinUrl}
               target="_blank"
               rel="noreferrer"
-              className="group flex items-center justify-between rounded-2xl border border-white/10 bg-[#09090B]/70 px-5 py-4 transition-colors hover:border-[#06B6D4]/40"
+              className="group flex items-center justify-between rounded-2xl border border-white/10 bg-[#131313]/80 px-5 py-4 transition-colors hover:border-[#D46F88]/50"
             >
               <div>
                 <p className="font-display text-base font-semibold text-[#FAFAFA]">LinkedIn</p>
                 <p className="font-mono text-xs text-[#A1A1AA]">in/krishna-dhamdhere</p>
               </div>
-              <ArrowUpRight className="h-4 w-4 text-[#A1A1AA] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#06B6D4]" />
+              <ArrowUpRight className="h-4 w-4 text-[#A1A1AA] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#D46F88]" />
             </a>
           </div>
         </motion.div>

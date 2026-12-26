@@ -50,7 +50,7 @@ export function CaseStudyDrawer({ project, onClose }: CaseStudyDrawerProps) {
             {/* Header */}
             <div className="flex items-center justify-between border-b border-white/10 px-6 py-4 sm:px-8">
               <div className="flex items-center gap-2.5 font-mono text-xs uppercase tracking-widest text-[#A1A1AA]">
-                <span className="rounded-md border border-[#10B981]/30 bg-[#10B981]/10 px-2 py-0.5 text-[#10B981]">
+                <span className="rounded-md border border-[#7F1DFF]/40 bg-[#7F1DFF]/15 px-2 py-0.5 text-[#D46F88]">
                   {project.index}
                 </span>
                 <span>Case Study</span>
@@ -67,7 +67,7 @@ export function CaseStudyDrawer({ project, onClose }: CaseStudyDrawerProps) {
 
             {/* Body */}
             <div className="flex-1 overflow-y-auto px-6 py-7 sm:px-8">
-              <p className="font-mono text-xs uppercase tracking-wider text-[#06B6D4]">
+              <p className="font-mono text-xs uppercase tracking-wider text-[#D46F88]">
                 {project.category}
               </p>
               <h2
@@ -87,7 +87,7 @@ export function CaseStudyDrawer({ project, onClose }: CaseStudyDrawerProps) {
                     key={metric.label}
                     className="rounded-xl border border-white/10 bg-[#121216] p-3"
                   >
-                    <p className="font-mono text-sm font-semibold text-[#10B981]">
+                    <p className="font-mono text-sm font-semibold text-[#D46F88]">
                       {metric.value}
                     </p>
                     <p className="mt-0.5 font-mono text-[10px] text-[#A1A1AA]">
@@ -118,7 +118,7 @@ export function CaseStudyDrawer({ project, onClose }: CaseStudyDrawerProps) {
                       key={i}
                       className="flex gap-3 rounded-xl border border-white/10 bg-[#121216] p-4 text-sm leading-relaxed text-[#A1A1AA]"
                     >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#7F1DFF]" />
                       <span>{detail}</span>
                     </li>
                   ))}
@@ -149,8 +149,8 @@ export function CaseStudyDrawer({ project, onClose }: CaseStudyDrawerProps) {
                       rel="noreferrer"
                       className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider transition-colors ${
                         isLive
-                          ? 'bg-[#10B981] text-[#09090B] hover:bg-[#34D399]'
-                          : 'bg-[#FAFAFA] text-[#09090B] hover:bg-[#06B6D4]'
+                          ? 'gradient-cta text-white hover:opacity-90'
+                          : 'bg-white text-[#131313] hover:bg-[#D46F88] hover:text-white'
                       }`}
                     >
                       {isLive ? (

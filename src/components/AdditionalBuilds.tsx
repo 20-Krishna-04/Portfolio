@@ -6,7 +6,7 @@ export function AdditionalBuilds() {
   return (
     <div className="mt-14 border-t border-white/10 pt-12">
       <div className="mb-7">
-        <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#06B6D4]">
+        <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#D46F88]">
           + Additional Builds
         </p>
         <h3 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#FAFAFA]">
@@ -22,11 +22,11 @@ export function AdditionalBuilds() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.4, delay: idx * 0.05 }}
-            className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#121216] p-5 transition-colors hover:border-[#06B6D4]/40"
+            className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#1A1A1D] p-5 transition-colors hover:border-[#7F1DFF]/50"
           >
             <div>
               <div className="flex items-center gap-2.5">
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-[#09090B] text-[#10B981]">
+                <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-[#131313] text-[#D46F88]">
                   <FolderGit2 className="h-4 w-4" />
                 </span>
                 <h4 className="font-display text-base font-semibold text-[#FAFAFA]">
@@ -54,7 +54,7 @@ export function AdditionalBuilds() {
                   href={build.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1 rounded-lg border border-[#10B981]/30 bg-[#10B981]/10 px-2.5 py-1 font-mono text-[10px] font-medium text-[#10B981] transition-colors hover:bg-[#10B981] hover:text-[#09090B]"
+                  className="inline-flex items-center gap-1 rounded-lg border border-[#7F1DFF]/40 bg-[#7F1DFF]/15 px-2.5 py-1 font-mono text-[10px] font-medium text-white transition-colors hover:bg-[#7F1DFF]"
                 >
                   <span>{build.linkLabel ?? 'View Link'}</span>
                   <ArrowUpRight className="h-3 w-3" />

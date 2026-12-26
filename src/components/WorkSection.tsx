@@ -33,7 +33,7 @@ export function WorkSection({ onSelectProject }: WorkSectionProps) {
           className="mb-10 flex flex-col justify-between gap-6 border-b border-white/10 pb-8 md:flex-row md:items-end"
         >
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#10B981]">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#D46F88]">
               01 / Selected Work
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#FAFAFA] sm:text-5xl">
@@ -54,8 +54,8 @@ export function WorkSection({ onSelectProject }: WorkSectionProps) {
                   onClick={() => setActiveTab(tab)}
                   className={`rounded-xl border px-3.5 py-2 font-mono text-[11px] font-medium transition-all ${
                     active
-                      ? 'border-[#10B981]/50 bg-[#10B981] text-[#09090B]'
-                      : 'border-white/10 bg-[#121216] text-[#A1A1AA] hover:border-white/25 hover:text-[#FAFAFA]'
+                      ? 'gradient-cta border-transparent text-white'
+                      : 'border-white/10 bg-[#1A1A1D] text-[#A1A1AA] hover:border-white/25 hover:text-white'
                   }`}
                 >
                   {tab}

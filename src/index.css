@@ -1,21 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #09090B;
-  --color-surface: #121216;
+  --color-bg: #131313;
+  --color-surface: #1A1A1D;
   --color-primary: #FAFAFA;
   --color-muted: #A1A1AA;
-  --color-emerald: #10B981;
-  --color-cyan: #06B6D4;
-  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --color-violet: #7F1DFF;
+  --color-rose: #D46F88;
+  --color-amber: #FFEB34;
+  --font-display: "Boldonse", "Inter", system-ui, sans-serif;
+  --font-section: "InterDisplay", "Inter", system-ui, sans-serif;
   --font-sans: "Inter", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 :root {
   color-scheme: dark;
-  --bg: #09090B;
-  --surface: #121216;
+  --bg: #131313;
+  --surface: #1A1A1D;
   --text-primary: #FAFAFA;
   --text-muted: #A1A1AA;
 }
@@ -38,67 +40,29 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Subtle engineering grid */
-.bg-eng-grid {
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-  background-size: 56px 56px;
+.gradient-cta {
+  background: linear-gradient(95deg, #7F1DFF 0%, #D46F88 62%, #F59E0B 100%);
 }
 
-/* Ambient telemetry glows */
-.glow-hero {
-  background:
-    radial-gradient(50% 45% at 22% 10%, rgba(16, 185, 129, 0.13) 0%, transparent 70%),
-    radial-gradient(45% 45% at 82% 20%, rgba(6, 182, 212, 0.12) 0%, transparent 70%);
-}
-
-.glow-footer {
-  background:
-    radial-gradient(55% 65% at 50% 100%, rgba(16, 185, 129, 0.12) 0%, rgba(6, 182, 212, 0.06) 45%, transparent 75%);
-}
-
-/* Infinite marquee ticker */
-@keyframes marquee-scroll {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-marquee {
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll 28s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
-/* Focus outline */
 :focus-visible {
-  outline: 2px solid rgba(16, 185, 129, 0.75);
+  outline: 2px solid #7F1DFF;
   outline-offset: 2px;
 }
 
-/* Custom dark scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #09090B;
+  background: #131313;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.16);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(16, 185, 129, 0.45);
+  background: #7F1DFF;
 }

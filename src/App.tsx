@@ -3,11 +3,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { CaseStudyDrawer } from './components/CaseStudyDrawer'
 import { FooterCTA } from './components/FooterCTA'
 import { Hero } from './components/Hero'
-import { MarqueeTicker } from './components/MarqueeTicker'
 import { Navbar } from './components/Navbar'
-import { PortfolioChatbot } from './components/PortfolioChatbot'
 import { StackMatrix } from './components/StackMatrix'
-import { TelemetryBar } from './components/TelemetryBar'
 import { TimelineSection } from './components/TimelineSection'
 import { Toast } from './components/Toast'
 import { WorkSection } from './components/WorkSection'
@@ -49,24 +46,26 @@ export default function App() {
       document.body.removeChild(textarea)
     }
     setCopied(true)
-    showToast(`Email copied: ${PROFILE.email}`)
+    showToast(`Copied ${PROFILE.email}`)
   }, [showToast])
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#09090B] text-[#FAFAFA]">
-        <TelemetryBar />
+      <div className="min-h-screen bg-[#131313] text-[#FAFAFA]">
         <Navbar />
 
         <main>
           <Hero onCopyEmail={handleCopyEmail} copied={copied} />
-          <MarqueeTicker />
-          <WorkSection onSelectProject={setSelectedProject} />
-          <StackMatrix />
-          <TimelineSection />
+          <div className="[&_h2]:font-[InterDisplay,Inter,sans-serif] [&_h3]:font-[InterDisplay,Inter,sans-serif] [&_h4]:font-[InterDisplay,Inter,sans-serif] font-[InterDisplay,Inter,sans-serif]">
+            <WorkSection onSelectProject={setSelectedProject} />
+            <StackMatrix />
+            <TimelineSection />
+          </div>
         </main>
 
-        <FooterCTA onCopyEmail={handleCopyEmail} copied={copied} />
+        <div className="[&_h2]:font-[InterDisplay,Inter,sans-serif] [&_h3]:font-[InterDisplay,Inter,sans-serif] font-[InterDisplay,Inter,sans-serif]">
+          <FooterCTA onCopyEmail={handleCopyEmail} copied={copied} />
+        </div>
 
         <CaseStudyDrawer
           project={selectedProject}
@@ -74,7 +73,6 @@ export default function App() {
         />
 
         <Toast message={toastMessage} />
-        <PortfolioChatbot />
       </div>
     </MotionConfig>
   )
