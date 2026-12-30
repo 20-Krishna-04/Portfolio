@@ -1,17 +1,5 @@
 # Krishna Dhamdhere — Personal Portfolio
-
-A high-contrast, dark-mode engineering portfolio built with **React**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion**. Designed with an obsidian & emerald/cyan telemetry aesthetic (`#09090B` · `#121216` · `#10B981` · `#06B6D4`), crisp typography (`Space Grotesk`, `Inter`, `JetBrains Mono`), and centralized data management.
-
-## ✨ Highlights
-
-- **Live Telemetry Bar & Glass Navbar** — System status indicator, location coordinates (`Pune, India`), `KD.` monogram, numbered navigation links, and mobile menu.
-- **Split Hero + Telemetry Card** — Editorial introduction, **View Selected Work**, **Download CV**, GitHub/LinkedIn links, one-click email copy with toast notification, and a live telemetry bento card.
-- **Infinite Marquee Ticker** — Smooth scrolling engineering focus strip.
-- **Filterable Featured Projects Bento Grid** — Category tabs (`All`, `Data Analytics & AI`, `Full-Stack & QA`) with interactive cards opening a slide-over **Case Study Drawer**.
-- **Additional Builds Archive** — Compact 2×2 grid highlighting experiments, tools, and game development work.
-- **4-Column Technical Stack Matrix** — Organized across Data Analytics & BI, AI & Machine Learning, Full-Stack Engineering, and Testing & Tools.
-- **Experience, Education & Certifications Timeline** — Clean career and academic history.
-- **Interactive Portfolio Chatbot** — Local zero-API-key assistant (`Krishna`) answering questions about projects, skills, experience, education, and contact info.
+![Uploading image.png…]()
 
 ## 🚀 Featured Projects
 
