@@ -35,33 +35,10 @@
 └── package.json
 ```
 
-## 💻 Local Development
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Run linter
-npm run lint
-
-# Build for production
-npm run build
-```
-
-## ✏️ Customization
-
-All personal details, projects, tech stack items, experience, education, certifications, and links live in [`src/data/portfolio.ts`](src/data/portfolio.ts). To enable the **Download CV** button, place your PDF at:
-
-```text
-public/Krishna_Dhamdhere_Resume.pdf
-```
-
 ## 📬 Contact
 
 - **Email:** krishnadhamdhere.despu.cse@gmail.com
 - **Phone:** +91 9322872997
 - **GitHub:** [github.com/20-Krishna-04](https://github.com/20-Krishna-04)
 - **LinkedIn:** [linkedin.com/in/krishna-dhamdhere-73a993272](https://www.linkedin.com/in/krishna-dhamdhere-73a993272)
+- **Portfolio:** (https://portfoliokrishna-one.vercel.app)
