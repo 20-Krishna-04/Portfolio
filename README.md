@@ -1,5 +1,5 @@
 # Krishna Dhamdhere — Personal Portfolio
-![Uploading image.png…]()
+<img width="1917" height="898" alt="Screenshot 2026-12-30 184617" src="https://github.com/user-attachments/assets/28a05af5-27a6-4f37-a44a-6e4cc5feb501" />
 
 ## 🚀 Featured Projects
 
